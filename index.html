@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أميرة كل القصص ✨</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;700&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js r128 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Three.js Background Canvas Container -->
+    <div id="canvas-container"></div>
+    
+    <!-- 2D Canvas for Cursor Trail (Stars & Glyphs) -->
+    <canvas id="cursor-trail"></canvas>
+
+    <!-- Intro Screen: 3D Book -->
+    <div id="intro-screen">
+        <div class="book-container">
+            <div class="book-cover">
+                <div class="book-front">
+                    <div class="book-border">
+                        <h2 class="book-arabic-title">أميرة</h2>
+                        <div class="book-divider">✧</div>
+                        <h3 class="book-english-title">The Princess of Stories</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button id="open-book-btn">Open the Book ✨</button>
+    </div>
+    
+    <!-- Main Story Scene -->
+    <main class="palace-scene hidden" id="main-scene">
+        <div class="title-wrapper">
+            <div class="candles-ring" id="candles-ring"></div>
+            <h1 class="glowing-name">Amira</h1>
+        </div>
+        
+        <div class="story-container">
+            <div class="glass-panel">
+                <h2 id="chapter-title" class="chapter-title"></h2>
+                <p id="chapter-text" class="chapter-text"></p>
+                <button id="next-btn" class="hidden">الفصل التالي 📖</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
